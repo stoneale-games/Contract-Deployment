@@ -2,10 +2,31 @@
   "network": "testnet",
   "deployedAt": "2026-10-21T00:00:00Z",
   "admin": "GCPX2276HEZKHLIPMC553SLBB3UJCQ377IU2DRICTSLFNDCXBOCWL5UI",
-  "reporter": "GCPX2276HEZKHLIPMC553SLBB3UJCQ377IU2DRICTSLFNDCXBOCWL5UI",
-  "stone": { "code": "STONE", "issuer": "GCPX2276HEZKHLIPMC553SLBB3UJCQ377IU2DRICTSLFNDCXBOCWL5UI", "contractId": "CCX55XV3JX5JCAK6PU4NVFH47ABA4KXRIKQCQHRVEXXCFWGHSQLTNCBG" },
+  "reporter": "GCIX57X3PRESAZC5U7ZXO3MEEVZ7TOKOF5EZBUINOXT3VZJRYYOAPY3E",
+  "stone": {
+    "code": "STONE",
+    "issuer": "GCPX2276HEZKHLIPMC553SLBB3UJCQ377IU2DRICTSLFNDCXBOCWL5UI",
+    "contractId": "CCX55XV3JX5JCAK6PU4NVFH47ABA4KXRIKQCQHRVEXXCFWGHSQLTNCBG"
+  },
   "rewardsContractId": "CB5CGHND7BPEJZBUKN4AO3UHNHXGG2U2OJ6ASWERKMMW54KIUKXOC6QC",
   "badgesContractId": "CBXEHWTFJDNWZNZESWLE67EODOBKSJG333F6ECPARPBXAV476J26RCOZ",
   "dailyCapStroops": "10000000000",
-  "badgeBaseUri": "https://stoneale.com/badges/"
+  "badgeBaseUri": "https://stoneale.com/badges/",
+  "upgrades": [
+    {
+      "contract": "stone-rewards",
+      "date": "2026-12-09",
+      "wasmHash": "0fa0c5c096dad482ef6907be13002da644c512af97824a52e21757a6e841913f",
+      "source": "stoneale-games/stoneale-contracts#11 (emergency pause)",
+      "ciRun": "https://github.com/stoneale-games/stoneale-contracts/actions/runs/48190817744"
+    }
+  ],
+  "reporterRotations": [
+    {
+      "date": "2026-12-09",
+      "from": "GCPX2276HEZKHLIPMC553SLBB3UJCQ377IU2DRICTSLFNDCXBOCWL5UI",
+      "to": "GCIX57X3PRESAZC5U7ZXO3MEEVZ7TOKOF5EZBUINOXT3VZJRYYOAPY3E",
+      "reason": "dedicated server key for the Frontend /api/claim function; admin key no longer used for signing awards"
+    }
+  ]
 }
