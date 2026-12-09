@@ -2,7 +2,7 @@
   "network": "testnet",
   "deployedAt": "2026-10-21T00:00:00Z",
   "admin": "GCPX2276HEZKHLIPMC553SLBB3UJCQ377IU2DRICTSLFNDCXBOCWL5UI",
-  "reporter": "GCIX57X3PRESAZC5U7ZXO3MEEVZ7TOKOF5EZBUINOXT3VZJRYYOAPY3E",
+  "reporter": "GBSVAF6JQLLTE6BG3IVLOFUWQO4GGPEF5GLK7MFMI5G263FKASMEF7XC",
   "stone": {
     "code": "STONE",
     "issuer": "GCPX2276HEZKHLIPMC553SLBB3UJCQ377IU2DRICTSLFNDCXBOCWL5UI",
@@ -27,6 +27,12 @@
       "from": "GCPX2276HEZKHLIPMC553SLBB3UJCQ377IU2DRICTSLFNDCXBOCWL5UI",
       "to": "GCIX57X3PRESAZC5U7ZXO3MEEVZ7TOKOF5EZBUINOXT3VZJRYYOAPY3E",
       "reason": "dedicated server key for the Frontend /api/claim function; admin key no longer used for signing awards"
+    },
+    {
+      "date": "2026-12-09",
+      "from": "GCIX57X3PRESAZC5U7ZXO3MEEVZ7TOKOF5EZBUINOXT3VZJRYYOAPY3E",
+      "to": "GBSVAF6JQLLTE6BG3IVLOFUWQO4GGPEF5GLK7MFMI5G263FKASMEF7XC",
+      "reason": "previous reporter secret was exposed in a log; old key removed as badge minter"
     }
   ]
 }
