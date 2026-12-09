@@ -19,6 +19,12 @@
       "wasmHash": "0fa0c5c096dad482ef6907be13002da644c512af97824a52e21757a6e841913f",
       "source": "stoneale-games/stoneale-contracts#11 (emergency pause)",
       "ciRun": "https://github.com/stoneale-games/stoneale-contracts/actions/runs/48190817744"
+    },
+    {
+      "contract": "wellness-badges",
+      "date": "2026-12-09",
+      "wasmHash": "5f982668ef240291a13ec660cf19f6c749f73a0732bb690884cbd01d607f797a",
+      "source": "stoneale-games/stoneale-contracts v0.1.0 (no code change; rebuilt by CI so the on-chain hash matches the release)"
     }
   ],
   "reporterRotations": [
