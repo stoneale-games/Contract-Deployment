@@ -79,9 +79,9 @@ scripts/set-reporter.sh "$(stellar keys address stoneale-reporter)"
 
 `node scripts/validate-badges.mjs` checks every definition. It also rejects attributes that look like personal or health data: badges are public and permanent.
 
-## Legacy
+## History
 
-`legacy-evm/` holds the original Ethereum/Polygon "Cryptopoker NFT minter" (2023). It's kept for reference only and is no longer maintained. Stoneale now runs on Stellar.
+This repo started in 2023 as an Ethereum/Polygon NFT minter for Cryptopoker. That code was removed when Stoneale moved to Stellar. It remains in git history before this change, but it is no longer maintained.
 
 ## Contributing
 
