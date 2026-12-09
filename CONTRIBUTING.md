@@ -27,7 +27,6 @@ CI does the same on every PR, with a fresh deployment each time.
 - Scripts must be **idempotent where possible** and **fail loudly** (`set -euo pipefail`, with clear error messages).
 - **Never commit secret keys** or `.env` files. Use Stellar CLI identities (`--source <name>`).
 - Badge metadata must never contain personal or health data.
-- Don't change `legacy-evm/`: it's archived.
 - Use [Conventional Commits](https://www.conventionalcommits.org), with one issue per PR (`Closes #N`).
 
 ## Security
